@@ -1,13 +1,13 @@
 {% set name = "tigramite" %}
-{% set version = "5.2.10.1" %}
+{% set version = "6.0.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 376bff91e8461bd082cfb97bd6c635999efc554913afe2470369a2716a344724
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: e51f3ab85ec89b156918cf7dba297c091462842444c49718ae8fe3dc4255d63c
 
 build:
   noarch: python
